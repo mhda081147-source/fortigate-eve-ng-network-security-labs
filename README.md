@@ -42,7 +42,7 @@ flowchart TD
 | 3 | Address Object & Group | สร้าง Object ของ Node และจัดกลุ่ม | เสร็จ |
 | 4 | Service Object | สร้าง Service Group เช่น HTTP, HTTPS, DNS และ ICMP | เสร็จ |
 | 5 | Schedule | จำกัดเวลาทำงานของ Policy ด้วย `Office_Hours` | เสร็จ |
-| 6 | VIP / DNAT | วางแผน Port Forwarding ไป NAS02 | พักไว้ |
+| 6 | VIP / DNAT | สร้าง VIP/DNAT และ Port Forwarding ไป NAS02 | เสร็จ |
 | 7 | Static Routing | ตรวจสอบ Static Route, Route Lookup และการเข้าถึง Node/NAS | เสร็จ |
 | 8 | Policy Order | ทดสอบหลัก First Match โดยสลับลำดับ Allow/Deny | เสร็จ |
 | 9 | Logs & Session Table | อ่าน Accept/Deny log, NAT และ Active Session | เสร็จ |
@@ -133,5 +133,5 @@ FortiView Sessions ใช้ดู Connection ที่ยังทำงาน�
 
 ## Current Status
 
-Lab 1-5 และ Lab 7-10 เสร็จแล้ว ส่วน Lab 6 (VIP/DNAT) พักไว้เพื่อทำต่อหลังเตรียม Web Server บน NAS02 ให้พร้อม
+Lab 1-10 เสร็จแล้ว ครอบคลุม Firewall Policy, Network Objects, Schedule, VIP/DNAT, Static Routing, Policy Order, Logs, Sessions และ Troubleshooting
 
